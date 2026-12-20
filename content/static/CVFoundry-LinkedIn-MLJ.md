@@ -1,55 +1,52 @@
 # LinkedIn Profile Source
 
 ## Headline
-AI LLM Technology Architecture — Associate Director | Federal AI Transformation & Governance Leader
+AI/LLM Technology Architecture — Associate Director | Federal AI Transformation & Governance | Architect of 170+ Repo Federated Agentic Ecosystem, Spatial Computing (WebXR) & Enclave AI Delivery
 
 ## About
-Associate Director focused on AI/LLM technology architecture and enterprise adoption—bringing governance, operating model design, and delivery execution together to turn generative AI into an auditable, repeatable capability. Led AI strategy and automation initiatives for a major DoD program, including an AI strategic plan aligned to NIST AI RMF, TRACE methodology for governed AI-assisted content production, and a TILETS enablement model that achieved >60% workforce AI literacy. Known for translating emerging AI capabilities into secure, practical workflows that improve delivery speed and communication quality. Maintains a hands-on, applied R&D posture—rapidly prototyping AI-augmented workflows to accelerate personal consulting throughput. By actively building and testing these capabilities at a micro-scale, I validate emerging architectural patterns (e.g., agentic orchestration, semantic search) to provide grounded, reality-tested advisory for enterprise-scale platform implementations.
+Associate Director focused on AI/LLM technology architecture, federal transformation, and responsible enterprise adoption—bridging strategy, NIST-aligned governance, and hands-on engineering to turn generative and agentic AI into an auditable, repeatable capability.
+
+Currently serving as Program AI Lead for U.S. Air Force MRO Modernization and Senior AI SME for the U.S. Department of Education, following DoD AI leadership where I authored a NIST AI RMF-aligned strategy, created the TRACE governed-production methodology, and drove >60% workforce AI enablement.
+
+Reality-Tested Applied R&D (The Foundry Suite):
+Over the past 12 months, I built and operated a 171-repository federated agentic ecosystem (37 MCP servers, 338 callable tools, 3,200+ automated tests) spanning CLI/MCP, Web, Mobile PWA, 3D WebXR Spatial Digital Twins (Spatial-Foundry), and geographically distributed multi-site edge systems. Building at this depth lets me stress-test emerging enterprise patterns firsthand and translate them into grounded, vendor-agnostic advisory:
+
+• Federated Agentic Governance: Git-native cross-repo handoff protocols, automated drift defense, and OWASP LLM06 action gating (Librarian-Foundry).
+• Legacy & Federal Modernization: Deterministic Oracle EBS R12.2 configuration governance (EBS-Config-Foundry), zero-daemon Semantic Sidecars for ALM Octane & BMC Remedy, computable ArchiMate 3.2, and mainframe COBOL reverse-engineering.
+• Practice-Scale Colleague Enablement: Decoupled dual-enclave packaging & cryptographic delta-patching (NIST SSDF / SLSA v1.2 aligned) delivering portable, zero-server co-pilots (PMO-Foundry, Candidate-Foundry, Transcript-Foundry)—now evolving into Distribution-Foundry (Foundry-Suite-Lite), an emerging pilot platform giving colleagues a zero-infrastructure on-ramp to agentic workflows.
+• Spatial Computing & Living Work Products: Moving "Beyond Page Down" with Three.js/WebXR digital twins and declarative 3D technical figures.
+
+Published Thought Leadership:
+Author of 20+ architectural monographs and field reports—including The Sovereign Team of One (Vol I), Federated Agentic Sovereignty (Vol II), Liberating Trapped Brilliance (ending the enterprise "workslop" tax), and a 4-part Enclave Delivery series—available on my public digital garden.
 
 
-**What I Do:**
+## Featured (Pin to LinkedIn Featured Section)
 
+• **The Sovereign Team of One (Vol I) — 12-Month Empirical Field Report & 30/60/90-Day Blueprint**
+  https://michaelljackson101.github.io/Share/Foundry-Suite/sovereign-team-of-one
+  Twelve months of audited first-party metrics across 171 repositories, 4,886 commits, 3,214 automated tests, and 37 MCP servers.
 
-• Lead complex, high-visibility delivery programs and modernization initiatives in regulated environments
+• **Federated Agentic Sovereignty (Vol II v1.0) — Living Architectural Treatise**
+  https://michaelljackson101.github.io/Share/Foundry-Suite/federated-agentic-sovereignty
+  How constitutional federation, Git-native point-to-point handoffs, and automated drift defense scale a 170+ repo modular AI ecosystem without collapse.
 
-• Design and govern AI/LLM adoption with human-in-the-loop operating models, controls, and traceability
+• **Liberating Trapped Brilliance — Ending the Charisma Tax & Enterprise 'Workslop' Trap**
+  https://michaelljackson101.github.io/Share/Essays/liberating-trapped-brilliance
+  Organizational blueprint and live proof of zero-distortion Receptor-Adapted AI (paired with The Cognitive Equalizer).
 
-• Drive execution discipline across scope, milestones, risks, and resourcing through transparent delivery governance
+• **Executive 1-Page CV (Interactive HTML)**
+  https://michaelljackson101.github.io/Share/static/CVFoundry-1P-MLJ.html
+  Single-page executive profile generated from CV-Foundry canonicals.
 
-• Scale and stabilize operations (including contact centers) while maintaining service continuity and quality
-
-• Translate complex program details into crisp executive communications and stakeholder-ready decisions
-
-
-
-**Key Strengths:**
-
-
-• AI/LLM: ai_program_governance, ai_operating_model_design, ai_risk_and_compliance, human_in_the_loop_systems
-
-• Delivery: complex_program_delivery, governance_and_controls, vendor_management, metrics_and_outcomes_management
-
-• Domains: defense, public_sector, healthcare_payer, contact_center
-
-• Tools: ai_first_ides, agentic_workflows, model_context_protocol, llmops, postgres, vector_storage, knowledge_graphs
+• **Full Executive Resume (Interactive HTML)**
+  https://michaelljackson101.github.io/Share/static/CVFoundry-R-MLJ.html
+  Comprehensive federal AI transformation, governance, and delivery curriculum vitae.
 
 
 
 
-Alongside client delivery, I invest heavily in a self-directed AI learning and prototyping track, building a small 'Foundry Suite' of reusable workflows for traceable, human-in-the-loop AI-assisted work—including COBOL-Foundry & Regenerative-Foundry for deterministic legacy core reverse-engineering, Level 4 Autonomous Edge Operations closing the loop with mobile self-healing mesh agents, SyntheticData-Foundry for zero-PII relational graph synthesis, and ClusterAnalysis-Foundry for GPU-accelerated unsupervised clustering. I also actively coach and equip colleagues to adopt these techniques responsibly, helping scale AI capability, confidence, and governance across teams.
-
-
-
-**Signature Proof / Major Wins:**
-
-• Developed AI-Augmented Mainframe Reverse Engineering & Specification Pipeline — Developed an AI-augmented legacy reverse-engineering pipeline (COBOL-Foundry & Regenerative-Foundry) that extracts business invariants, JCL workflows, and decision truth tables from undocumented mainframe codebases, producing audit-ready specifications for mission-critical core modernization
-
-• Engineered Unsupervised Machine Learning Pipeline for LLM Context Compression — Architected HDBSCAN density clustering and UMAP dimensionality reduction down to 10D/2D to eliminate LLM context window bottlenecks by compressing large-scale telemetry into discrete mathematical medoids
-
-• Built Schema-Driven Privacy-Preserving Synthetic Data & Vector Synthesis Engine — Engineered stateful LangGraph relational graph engine enforcing parent-child foreign key integrity, temporal constraints, and AES-128 column encryption (@encrypt) for offline LLM benchmarking
-
-• Deployed Zero-Idle Kernel-Level Inotify Event Routing & Compute Auto-Scaling — Deployed Linux kernel inotify file drop watchers (IN_CLOSE_WRITE) replacing CPU polling loops with zero-idle reactive intake classification across multi-node ecosystem
-
+## Skills & Keywords
+Federated AI Architecture • Model Context Protocol (MCP) • Agentic Workflow Design (LangGraph, FastAPI) • Spatial Computing & WebXR Digital Twins • Decoupled Enclave Delivery (NIST SSDF / SLSA) • OWASP LLM Security & Action Gating • Computable Enterprise Architecture (ArchiMate 3.2, TOGAF) • Zero-Daemon Semantic Sidecars (SQLite, FAISS) • Oracle EBS R12 Modernization • AI Program Governance (NIST AI RMF) • Human-in-the-Loop Systems • AI Workforce Enablement & Mentorship • PostgreSQL & pgvector
 
 
 ## Experience
@@ -63,11 +60,11 @@ Alongside client delivery, I invest heavily in a self-directed AI learning and p
 
 • Direct artificial intelligence architecture, roadmap execution, and best-practice adoption as Program AI Lead across an established enterprise implementation team of several hundred personnel deploying Oracle MRO capabilities Air Force-wide
 
-• Promoted and prototyped an 'AI-Augmented Data Management' journey, demonstrating automated validation, anomaly detection, and schema reconciliation patterns to de-risk high-volume migration of complex legacy aviation maintenance records into the target system
+• Built EBS-Config-Foundry for deterministic Oracle EBS R12.2 configuration lifecycle governance, cross-instance diffing, lineage verification, and automated BR100 runbook assembly, alongside standalone MRO-OBIEE and DoD Advana (BLADE/FASTR) integration accelerators
 
-• Developed exploratory MCP tooling and knowledge pipelines for Illustrated Parts Breakdown (IPB) decomposition and Interface Control Document (ICD) schema reconciliation to test accelerated technical order ingestion
+• Pioneered non-invasive Zero-Daemon Semantic Sidecar prototypes (SQLite + FAISS + SHA-256 CDC + audit-log process mining + Monte Carlo simulation) for legacy ALM Octane and BMC Remedy environments to unlock AI analytics and weak-signal detection without modifying production databases
 
-• Prototyped Role-Based Access Control (RBAC) and Segregation of Duties (SoD) audit models to simulate role assignments, detect dormancy, and evaluate automated NIST compliance briefing generation
+• Promoted and prototyped an 'AI-Augmented Data Management' journey, demonstrating automated validation, anomaly detection, and schema reconciliation patterns alongside IPB decomposition, ICD alignment, and NIST-aligned RBAC/SoD audit tooling to de-risk aviation maintenance modernization
 
 
 
@@ -169,13 +166,13 @@ Alongside client delivery, I invest heavily in a self-directed AI learning and p
 **Client:** Self-Directed AI Learning and Experimentation
 
 
-• Developed an AI-augmented legacy reverse-engineering pipeline (COBOL-Foundry & Regenerative-Foundry) that extracts business invariants, JCL workflows, and decision truth tables from undocumented mainframe codebases, producing audit-ready specifications for mission-critical core modernization
+• Scaled self-directed applied AI R&D over 12 months into a governed 171-repository federated agentic ecosystem (4,886 commits, 3,214 automated tests, 37 MCP servers exposing 338 tools) spanning a 5-Surface UX (CLI/MCP, Web, Mobile PWA, 3D WebXR, VoIP/Edge), Constitutional Git-native handoffs (Rule 17), and OWASP LLM06 action gating (Librarian-Foundry)
 
-• Operationalized a multi-tenant AI Governance Pipeline with semantic web crawling and robust PDF/HTML parsing for compliant AI sourcing
+• Built Spatial-Foundry—a Three.js/WebGL/WebXR 3D operational command sanctum and 2.5D/3D Digital Twin unifying live telemetry across 10+ domain services—and pioneered declarative 3D technical figures (exploded MRO parts catalogs, EBS RBAC SoD visualizers) advancing living spatial work products ('Beyond Page Down')
 
-• Architected Import-Foundry and integrated it with Intent-Foundry workflows, translating ambiguous business intent into execution-ready assets through strict human-in-the-loop gating
+• Engineered NIST SP 800-218 (SSDF) and SLSA v1.2-aligned decoupled enclave packaging and cryptographic delta-patching (Export-Foundry) and architected Distribution-Foundry (Foundry-Suite-Lite), an emerging pilot platform packaging zero-infrastructure AI starter workflows with fail-closed leak gating for Builder and Adopter peers
 
-• Built Liaison-Foundry NLP Intake, a unified parser automating Fastmail, KDE Connect SMS, and Todoist 'Wave Reports' (audio summaries via Voice-Foundry)
+• Developed deterministic legacy and enterprise modernization toolkits including COBOL-Foundry & Regenerative-Foundry (mainframe reverse engineering), EBS-Config-Foundry (Oracle EBS R12.2 config diffing & BR100 assembly), ArchiMate-Lite-Foundry (SQL/Graph/FAISS computable architecture), and zero-daemon ALM/ITSM Semantic Sidecars
 
 
 
@@ -185,13 +182,13 @@ Alongside client delivery, I invest heavily in a self-directed AI learning and p
 **Client:** Internal (Accenture)
 
 
-• Mentored 40-50 practitioners on AI adoption, leveraging 35+ years of experience to inspire and guide the next generation of the workforce
+• Delivered portable, zero-server AI co-pilots empowering colleagues and ~260+ person delivery teams (PMO-Foundry, Candidate-Foundry, Transcript-Foundry, ArchiMate-Lite-Foundry, Space-Foundry), governed by a decoupled enclave delivery and cryptographic delta-patching model (Export-Foundry) that prevents Shadow IT across corporate and CUI boundaries
 
-• Developed and maintained a SharePoint AI blog with 200+ users, publishing weekly content on research, automation, and prompt techniques
+• Architected Distribution-Foundry (Foundry-Suite-Lite)—an emerging pilot distribution platform giving colleagues a zero-infrastructure on-ramp to agentic workflows across Builder and Adopter tracks—and published 20+ open architectural monographs and blueprints (including The Sovereign Team of One, Federated Agentic Sovereignty, and Liberating Trapped Brilliance)
 
-• Curated a self-describing, portable Enterprise Prompt Catalog (~80 prompts) widely used across the firm and directly on federal client engagements
+• Mentored 40-50 practitioners on AI adoption, maintained an internal SharePoint AI blog reaching 200+ users with weekly research and automation guidance, and curated a portable Enterprise Prompt Catalog (~80 prompts) used directly on federal engagements
 
-• Served as an ambassador for talent acquisition, participating heavily in interviews to assess fit and support the firm's growth ambition
+• Served as an ambassador for talent acquisition, conducting technical and cultural interviews and building Candidate-Foundry to elevate structured interview prep and weighted scorecard rigor
 
 
 
@@ -553,4 +550,4 @@ M.S., Management Information Systems
 
 
 ---
-*Generated by CV-Foundry: CV-Foundry v0.1.6 — 2026-10-03 (rev 98aaf68cfa)*
+*Generated by CV-Foundry: CV-Foundry v0.1.6 — 2026-12-20 (rev 51a3716ae1)*
